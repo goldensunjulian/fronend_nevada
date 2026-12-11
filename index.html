@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heladería Nevada | Tradición desde 1990 • Girón, Santander</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <img src="img/logo-nevada.png" alt="Logo Heladería Nevada" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <span class="brand-title">NEVADA</span>
+          <span class="brand-sub">heladería desde 1990</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#inicio">Categorías</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#destacados">Experiencia</a>
+        <a href="#carta">Carta 2026</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="https://www.instagram.com/nevada.giron/" target="_blank" rel="noopener" class="btn-ig">
+          <i class="fa-brands fa-instagram"></i> @nevada.giron
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. SECCIÓN COLLAGE DE CATEGORÍAS -->
+  <section id="inicio" class="section-collage">
+    <div class="container">
+      <div class="collage-header">
+        <div class="badges-row">
+          <span class="badge badge-purple"><i class="fa-solid fa-award"></i> Tradición desde 1990</span>
+          <span class="badge badge-teal"><i class="fa-solid fa-paw"></i> Pet Friends</span>
+        </div>
+        <h1>Acompañando generaciones con sabor y cariño</h1>
+        <p>Explora nuestras familias de productos artesanales y filtra la carta con un clic.</p>
+      </div>
+
+      <div class="collage-grid">
+        <!-- Tarjeta Grande Principal -->
+        <article class="collage-item item-tall" style="background-image: url('img/productos/cholado-nevada.jpg');">
+          <div class="collage-overlay">
+            <span class="collage-tag">Insignia de la casa</span>
+            <h3>Cholados</h3>
+            <p>Fruta fresca, hielo triturado, lecherita y helado artesanal.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Cholados">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Tarjeta Ancha Superior -->
+        <article class="collage-item item-wide" style="background-image: url('img/productos/banana-split.jpg');">
+          <div class="collage-overlay">
+            <span class="collage-tag">Para compartir</span>
+            <h3>Especiales con Helado</h3>
+            <p>Banana Split, Ensaladas de Frutas, Merengón, Brownie y Copas Fit.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Especiales con Helado">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Tarjetas Medianas -->
+        <article class="collage-item" style="background-image: url('img/productos/malteada-gourmet.jpg');">
+          <div class="collage-overlay">
+            <h3>Frappes y Malteadas</h3>
+            <p>Cremosas, gourmet y con toppings irresistibles.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Frappes y Malteadas">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="collage-item" style="background-image: url('img/productos/cono-especial.jpg');">
+          <div class="collage-overlay">
+            <h3>Conos y Vasos</h3>
+            <p>21 sabores artesanales en cono galleta o sundae.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Conos y Vasos">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Tarjetas Inferiores -->
+        <article class="collage-item" style="background-image: url('img/productos/copas-suaves.jpg');">
+          <div class="collage-overlay">
+            <h3>Helados Suaves</h3>
+            <p>Crocantes, instantáneos y copas con M&amp;Ms u Oreo.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Helados Suaves">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="collage-item" style="background-image: url('img/productos/copas-infantiles.jpg');">
+          <div class="collage-overlay">
+            <h3>Infantiles y Canastas</h3>
+            <p>Copa Payaso, Piñata, Abejita y ChocoCanastas.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Infantiles y Canastas">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="collage-item" style="background-image: url('img/productos/nevados.jpg');">
+          <div class="collage-overlay">
+            <h3>Refrescantes y Caseritos</h3>
+            <p>Nevados de fruta, raspados y helado casero tradicional.</p>
+            <button type="button" class="btn-ver-mas" data-ir-categoria="Refrescantes y Caseritos">
+              Ver más <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SECCIÓN SOBRE NOSOTROS + CONTACTO -->
+  <section id="nosotros" class="section-nosotros">
+    <div class="container nosotros-grid">
+      <div class="nosotros-story">
+        <span class="section-kicker">Nuestra Historia</span>
+        <h2>Más de tres décadas endulzando a Girón</h2>
+        <p>
+          Desde <strong>1990</strong>, en <strong>Heladería Nevada</strong> hemos convertido cada visita en un recuerdo en familia. Combinamos recetas tradicionales santandereanas, frutas seleccionadas del día y helados artesanales preparados con dedicación.
+        </p>
+        <p>
+          Somos un punto de encuentro abierto para todos —incluidas tus mascotas gracias a nuestro espacio <strong>Pet Friends</strong>— en el Barrio Portal Campestre.
+        </p>
+
+        <div class="nosotros-highlights">
+          <div class="highlight-box">
+            <strong>+35 años</strong>
+            <span>De tradición local</span>
+          </div>
+          <div class="highlight-box">
+            <strong>21 Sabores</strong>
+            <span>Artesanales diarios</span>
+          </div>
+          <div class="highlight-box">
+            <strong>Pet Friends</strong>
+            <span>Bienvenidos con mascota</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contacto-card">
+        <h3>Contáctanos y Haz tu Pedido</h3>
+        <p>Escríbenos directamente para domicilios, disponibilidad de sabores o reservas.</p>
+
+        <ul class="contacto-links">
+          <li>
+            <a href="https://wa.me/573142181192" target="_blank" rel="noopener" class="contact-item whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp Directo</strong>
+                <span>+57 314 218 1192</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/nevada.giron/" target="_blank" rel="noopener" class="contact-item instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <div>
+                <strong>Instagram Oficial</strong>
+                <span>@nevada.giron</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://linktr.ee/heladerianevada" target="_blank" rel="noopener" class="contact-item linktree">
+              <i class="fa-solid fa-link"></i>
+              <div>
+                <strong>Todos nuestros enlaces</strong>
+                <span>linktr.ee/heladerianevada</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <div class="horario-pill">
+          <i class="fa-solid fa-clock"></i> Atención todos los días • Portal Campestre, Girón
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SECCIÓN CARRUSEL DECORATIVO -->
+  <section id="destacados" class="section-carrusel">
+    <div class="container">
+      <div class="carrusel-wrapper" id="nevada-carrusel">
+        <div class="carrusel-track" id="carrusel-track">
+          <!-- Slide 1 -->
+          <div class="carrusel-slide active">
+            <img src="img/carrusel/carrusel-helados.jpg" alt="Helados Artesanales Nevada" onerror="this.src='img/placeholder.jpg'" />
+            <div class="slide-caption">
+              <span class="badge badge-gold">Cremosidad Única</span>
+              <h3>Elige entre 21 sabores artesanales</h3>
+              <p>Desde Queso con Bocadillo y Brevas con Arequipe hasta Cheesecake de Mora, Macadamia y Crema de Whisky.</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carrusel-slide">
+            <img src="img/carrusel/carrusel-dueña.jpg" alt="Tradición Heladería Nevada" onerror="this.src='img/placeholder.jpg'" />
+            <div class="slide-caption">
+              <span class="badge badge-gold">Tradición desde 1990</span>
+              <h3>Atención familiar con cariño en Girón</h3>
+              <p>Más de 35 años preparando copas, cholados y fruta fresca seleccionada todos los días en Portal Campestre.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carrusel-slide">
+            <img src="img/carrusel/carrusel-gta.jpg" alt="Experiencia Heladería Nevada" onerror="this.src='img/placeholder.jpg'" />
+            <div class="slide-caption">
+              <span class="badge badge-gold">Asistente Virtual 24/7</span>
+              <h3>¿No sabes qué pedir hoy?</h3>
+              <p>Pregúntale a nuestro chatbot por recomendaciones según tu presupuesto, antojos o bebidas refrescantes.</p>
+              <button type="button" id="open-chat-slide" class="btn-primary">
+                <i class="fa-solid fa-sparkles"></i> Hablar con Nevada IA
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="carrusel-btn prev" id="carrusel-prev" aria-label="Anterior">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button type="button" class="carrusel-btn next" id="carrusel-next" aria-label="Siguiente">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carrusel-dots" id="carrusel-dots">
+          <button type="button" class="dot active" data-slide="0" aria-label="Diapositiva 1"></button>
+          <button type="button" class="dot" data-slide="1" aria-label="Diapositiva 2"></button>
+          <button type="button" class="dot" data-slide="2" aria-label="Diapositiva 3"></button>
+        </div>
+
+        <div class="carrusel-progress">
+          <div class="carrusel-progress-bar" id="carrusel-progress-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SECCIÓN CATÁLOGO DINÁMICO Y SABORES -->
+  <section id="carta" class="section-carta">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Menú Oficial 2026</span>
+        <h2>Nuestra Carta</h2>
+        <p>Filtra por categoría o haz clic en <strong>"Preguntar a IA"</strong> en cualquier producto para conocer detalles.</p>
+      </div>
+
+      <div class="filtros" id="filtros-categoria">
+        <button type="button" class="filtro-btn active" data-categoria="todos">Todos</button>
+        <button type="button" class="filtro-btn" data-categoria="Cholados">Cholados</button>
+        <button type="button" class="filtro-btn" data-categoria="Especiales con Helado">Especiales</button>
+        <button type="button" class="filtro-btn" data-categoria="Conos y Vasos">Conos y Vasos</button>
+        <button type="button" class="filtro-btn" data-categoria="Helados Suaves">Suaves &amp; Crocantes</button>
+        <button type="button" class="filtro-btn" data-categoria="Frappes y Malteadas">Frappes y Malteadas</button>
+        <button type="button" class="filtro-btn" data-categoria="Infantiles y Canastas">Infantiles y Canastas</button>
+        <button type="button" class="filtro-btn" data-categoria="Refrescantes y Caseritos">Refrescantes</button>
+      </div>
+
+      <div class="productos-grid" id="productos-grid"></div>
+
+      <p class="nota-llevar">
+        <i class="fa-solid fa-circle-info"></i> Recuerda que todo artículo para llevar tiene un costo adicional.
+      </p>
+
+      <!-- Nube de 21 Sabores integrada debajo de la carta -->
+      <div class="sabores-box" id="sabores">
+        <h3><i class="fa-solid fa-ice-cream"></i> Nuestros 21 Sabores de Helado</h3>
+        <p>Haz clic en cualquier sabor para preguntarle a la IA en qué productos puedes combinarlo.</p>
+        <div class="sabores-cloud" id="sabores-cloud"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECCIÓN UBICACIÓN (MAPS) -->
+  <section id="ubicacion" class="section-ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">¿Cómo Llegar?</span>
+        <h2>Visítanos en Girón, Santander</h2>
+        <p><i class="fa-solid fa-location-dot"></i> Calle 19 #25-127, Barrio Portal Campestre • Girón, Santander</p>
+      </div>
+
+      <div class="mapa-full-card">
+        <iframe
+          title="Ubicación Heladería Nevada Girón"
+          src="https://www.google.com/maps?q=Calle+19+%2325-127+Portal+Campestre+Giron+Santander&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="mapa-bar">
+          <span><i class="fa-solid fa-paw"></i> Zona Pet Friends • Parqueadero cercano en Portal Campestre</span>
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle+19+%2325-127+Portal+Campestre+Giron+Santander" target="_blank" rel="noopener" class="btn-primary">
+            <i class="fa-solid fa-diamond-turn-right"></i> Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p><strong>Heladería Nevada</strong> • Tradición desde 1990 • Girón, Santander</p>
+      <p>Catálogo Dinámico Spring Boot + PostgreSQL &amp; Asistente RAG con Gemini AI</p>
+    </div>
+  </footer>
+
+  <!-- ================= 6. WIDGET FLOTANTE CHATBOT GEMINI (RAG) ================= -->
+  <button type="button" id="chat-toggle-btn" class="chat-toggle-btn" aria-label="Abrir chat asistente">
+    <i class="fa-solid fa-comment-dots"></i>
+  </button>
+
+  <aside id="chat-window" class="chat-window hidden">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <i class="fa-solid fa-ice-cream"></i>
+        <div>
+          <h4>Asistente Nevada IA</h4>
+          <span id="connection-status" class="status disconnected">Desconectado</span>
+        </div>
+      </div>
+      <button type="button" id="chat-close-btn" class="chat-close-btn" aria-label="Cerrar chat">&times;</button>
+    </div>
+
+    <div class="api-config">
+      <input
+        type="password"
+        id="api-key-input"
+        placeholder="Pega tu API Key de AI Studio..."
+        autocomplete="off"
+      />
+      <button type="button" id="save-key-btn">Conectar</button>
+    </div>
+
+    <main id="chat-history" class="chat-history">
+      <div class="message system">
+        Ingresa tu API Key de Google AI Studio arriba y presiona <strong>Conectar</strong> para indexar la carta de Heladería Nevada.
+      </div>
+    </main>
+
+    <div class="chat-chips">
+      <button type="button" class="chip">¿Qué cholados tienen?</button>
+      <button type="button" class="chip">Algo con maracuyá</button>
+      <button type="button" class="chip">¿Dónde quedan ubicados?</button>
+    </div>
+
+    <form id="chat-form" class="chat-form">
+      <textarea
+        id="prompt-input"
+        rows="1"
+        placeholder="Pregunta por sabores, precios o ubicación..."
+        disabled
+      ></textarea>
+      <button type="submit" id="send-btn" disabled aria-label="Enviar">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+  </aside>
+
+  <!-- Scripts modulares -->
+  <script type="module" src="js/carrusel.js"></script>
+  <script type="module" src="js/catalogo.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
